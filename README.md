@@ -76,7 +76,11 @@
 ## 📈 Contribution Activity | 贡献活动
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Carefree-happy&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=22D3EE&area=true&area_color=312E81&hide_border=true" alt="GitHub activity graph"/>
+  <img
+    src="https://gitshine.com/graph?username=Carefree-happy&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=22D3EE&area=true&area_color=312E81&hide_border=true"
+    alt="GitHub Activity Graph"
+    width="100%"
+  />
 </div>
 
 ## 🤝 Connect | 联系我
